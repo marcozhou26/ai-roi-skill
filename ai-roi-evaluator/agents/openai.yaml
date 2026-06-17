@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI ROI Skill"
+  short_description: "评估 AI 工具订阅回报并生成到期复盘提醒与记录包"
+  default_prompt: "Use $ai-roi-evaluator to evaluate whether an AI tool subscription is worth buying and prepare a renewal review plan."
